@@ -1,0 +1,1 @@
+{"name": "Ein Stück Kiel", "short_name": "Ein Stück Kiel", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#ffb39a", "theme_color": "#ffb39a", "icons": [{"src": "icon.png", "sizes": "512x512", "type": "image/png"}]}
